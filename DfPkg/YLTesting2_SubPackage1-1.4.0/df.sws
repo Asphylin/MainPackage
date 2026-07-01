@@ -1,0 +1,11 @@
+{
+    "description": "SubPackage1 description",
+    "df": 26.0,
+    "package": {
+        "includeFiles": [
+            "${Programs}\\dactreelist.dll"
+        ],
+        "license": "Apache-1.0",
+        "version": "1.4.0"
+    }
+}

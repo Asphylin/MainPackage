@@ -1,0 +1,17 @@
+{
+    "dependencies": {
+        "DataFlex-dev/Graphics": {
+            "ref": "3.5.1"
+        },
+        "DataFlex-dev/Security (CNG)": {
+            "ref": "1.0.0"
+        },
+        "DataFlex-dev/Security (core)": {
+            "ref": "1.0.0"
+        },
+        "DataFlex-dev/Toast": {
+            "ref": "0.1.4"
+        }
+    },
+    "lockVersion": "1.0.0"
+}

@@ -1,0 +1,14 @@
+{
+    "dependencies": [
+        "YLTesting2/SubPackage1#1.4.0"
+    ],
+    "description": "MainPackage for testing",
+    "df": 26.0,
+    "package": {
+        "license": "Apache-1.0",
+        "version": "1.4.1"
+    },
+    "studio": {
+        "TestWindowsProject": "MainProject.src"
+    }
+}

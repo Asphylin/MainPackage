@@ -1,0 +1,14 @@
+[Header]
+Mask=*.src;*.vw;*.sl;*.dg;*.rv;*.bp;*.pkg;*.wo;*.dd;*.inc;*.tpl;*.dfo;*.asp;*.asa;*.html;*.css;*.js
+Active=0
+SubDirectories=1
+WholeWordOnly=0
+RegularExpression=0
+SearchWhere=0
+Location=D:\Projects\Testing\Studio\26.0\PkgMngr\MainPackage\IdeSrc\Yannick_FindInFiles.dsk
+[D:\Projects\Testing\Studio\26.0\PkgMngr\MainPackage\AppSrc]
+IsEnabled=1
+[D:\Projects\Testing\Studio\26.0\PkgMngr\MainPackage\DDSrc]
+IsEnabled=1
+[D:\Projects\Testing\Studio\26.0\PkgMngr\MainPackage\AppHtml]
+IsEnabled=1

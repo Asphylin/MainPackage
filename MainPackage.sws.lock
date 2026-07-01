@@ -1,0 +1,8 @@
+{
+    "dependencies": {
+        "YLTesting2/SubPackage1": {
+            "ref": "1.4.0"
+        }
+    },
+    "lockVersion": "1.0.0"
+}
